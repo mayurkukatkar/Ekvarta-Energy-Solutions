@@ -238,36 +238,7 @@
   color: rgba(255,255,255,0.8);
 }
 
-/* Responsive */
-@media screen and (max-width: 960px) {
-  .story-grid {
-    grid-template-columns: 1fr;
-    gap: 40px;
-    text-align: center;
-  }
 
-  .section-title.text-left {
-    text-align: center !important;
-  }
-  
-  .mv-grid, .stats-grid {
-    grid-template-columns: 1fr;
-  }
-  
-  .experience-badge {
-    right: 50%;
-    transform: translateX(50%);
-    bottom: -30px;
-  }
-  
-  .page-title {
-    font-size: 3rem;
-  }
-  
-  .leadership-grid {
-    grid-template-columns: 1fr;
-  }
-}
 
 /* Features Grid */
 .features-grid {
@@ -349,3 +320,35 @@
   color: rgba(255,255,255,0.8);
   font-size: 1.1rem;
 }
+
+/* Responsive Overrides (Always at the bottom) */
+@media screen and (max-width: 960px) {
+  .story-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    text-align: center;
+  }
+
+  .section-title.text-left {
+    text-align: center !important;
+  }
+  
+  .mv-grid, .stats-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .experience-badge {
+    right: 50%;
+    transform: translateX(50%);
+    bottom: -30px;
+  }
+  
+  .page-title {
+    font-size: 3rem;
+  }
+  
+  .leadership-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
