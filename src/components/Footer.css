@@ -1,0 +1,121 @@
+.footer {
+  background-color: var(--dark-slate);
+  color: var(--white);
+  padding-top: 5rem;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1.5fr;
+  gap: 4rem;
+  margin-bottom: 4rem;
+}
+
+.footer-logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  letter-spacing: 1px;
+}
+
+.footer-logo .logo-text-green { color: #8CC63F; } /* Lighter green for dark bg */
+.footer-logo .logo-text-orange { color: var(--primary-orange); }
+
+.footer-desc {
+  color: var(--gray-light);
+  margin-bottom: 1.5rem;
+  font-weight: 300;
+}
+
+.footer-badges {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.badge {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: rgba(255,255,255,0.1);
+  padding: 8px 15px;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  width: fit-content;
+}
+
+.footer-title {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+  color: var(--white);
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.footer-title::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 40px;
+  height: 3px;
+  background-color: var(--primary-orange);
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-links a {
+  color: var(--gray-light);
+  transition: color 0.2s;
+}
+
+.footer-links a:hover {
+  color: var(--primary-orange);
+}
+
+.footer-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.footer-contact li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: var(--gray-light);
+  font-size: 0.95rem;
+}
+
+.contact-icon {
+  color: var(--primary-orange);
+  margin-top: 3px;
+  flex-shrink: 0;
+}
+
+.footer-contact a {
+  color: var(--gray-light);
+  transition: color 0.2s;
+}
+
+.footer-contact a:hover {
+  color: var(--primary-orange);
+}
+
+.footer-bottom {
+  text-align: center;
+  padding: 1.5rem 0;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  font-size: 0.9rem;
+  color: var(--gray-light);
+}
+
+@media screen and (max-width: 960px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+  }
+}
