@@ -125,6 +125,7 @@
 @media screen and (max-width: 960px) {
   .navbar {
     height: 80px;
+    background: rgba(255, 255, 255, 0.98); /* More solid for better contrast */
   }
 
   .navbar-container {
@@ -133,24 +134,24 @@
   }
 
   .navbar-logo img {
-    height: 70px !important;
+    height: 60px !important; /* Slightly smaller logo to fit better */
   }
 
   .nav-menu {
-    display: none !important; /* Hide traditional mobile menu drawer */
+    display: none !important;
   }
 
   .menu-icon {
-    display: none !important; /* Hide burger icon */
+    display: none !important;
   }
 
   .navbar-btn {
-    display: block !important; /* Show action button in header */
+    display: block !important;
   }
 
   .navbar-btn .btn {
-    padding: 10px 18px;
-    font-size: 0.9rem;
+    padding: 8px 16px;
+    font-size: 0.85rem;
   }
 }
 

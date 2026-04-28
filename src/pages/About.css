@@ -72,7 +72,16 @@
 .services-page > section:first-child,
 .gallery-page > section:first-child,
 .contact-page > section:first-child {
-  padding-top: 120px;
+  padding-top: 140px;
+}
+
+@media screen and (max-width: 768px) {
+  .about-page > section:first-child,
+  .services-page > section:first-child,
+  .gallery-page > section:first-child,
+  .contact-page > section:first-child {
+    padding-top: 130px; /* Increased to avoid overlap */
+  }
 }
 
 .mb-50 {
