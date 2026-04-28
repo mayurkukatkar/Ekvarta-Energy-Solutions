@@ -1,12 +1,19 @@
-/* Hero Section */
 .hero-section {
   padding: 0;
   position: relative;
   overflow: hidden;
   height: 100vh;
+  min-height: 700px;
   display: flex;
   align-items: center;
   color: white;
+}
+
+@media screen and (max-width: 768px) {
+  .hero-section {
+    height: calc(100vh - 70px); /* Adjust for bottom nav */
+    min-height: auto;
+  }
 }
 
 /* Background Video Styles */
@@ -333,6 +340,12 @@
   grid-template-columns: 1fr 1fr;
   gap: 60px;
   align-items: center;
+}
+
+@media screen and (max-width: 960px) {
+  .about-container {
+    text-align: center;
+  }
 }
 
 .about-image-box {
@@ -720,8 +733,13 @@
     grid-template-columns: 1fr;
   }
 
+  .navbar-container {
+    justify-content: center;
+  }
+
   .hero-container {
-    padding-top: 120px;
+    padding-top: 40px;
+    padding-bottom: 80px;
   }
 
   .hero-pills-wrapper {

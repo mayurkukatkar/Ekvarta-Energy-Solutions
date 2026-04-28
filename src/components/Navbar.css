@@ -129,6 +129,7 @@
 
   .navbar-container {
     height: 80px;
+    justify-content: center;
   }
 
   .navbar-logo img {
